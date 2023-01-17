@@ -1,6 +1,9 @@
 
 # Table of contents
 1. [Server Setup](#server-setup)
+    1. [Building](#building)
+    2. [Running](#running)
+    3. [Example config](#example-config)
 2. [Config entries](#config-entries)
 3. [Map sizes](#standard-map-sizes)
 4. [CentrED/CentrED+ Migration](#migration)
@@ -8,7 +11,24 @@
     2. [CentrED+](#centred+)
 
 ## Server Setup
-Here's an example cedserver.xml
+### Building
+Simply run in terminal:
+
+`dotnet build`
+
+To build a release
+
+`dotnet build -c release`
+
+### Running
+Just run the application.\
+It will look for xml config file with the same name as executable (eg. **cedserver.exe** and **cedserver.xml**)\
+If config file is absent, it will guide you through basic configuration
+
+### CentrED+ mode
+To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in configuration file
+
+### Example config
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <CEDConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" Version="3">
