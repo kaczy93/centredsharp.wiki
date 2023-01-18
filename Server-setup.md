@@ -35,14 +35,14 @@ To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in confi
   <CentrEdPlus>false</CentrEdPlus>
   <Port>2597</Port>
   <Map>
-    <Map>D:/Nel/Centred/files_new/map0.mul</Map>
-    <StaIdx>D:/Nel/Centred/files_new/staidx0.mul</StaIdx>
-    <Statics>D:/Nel/Centred/files_new/statics0.mul</Statics>
+    <Map>map0.mul</Map>
+    <StaIdx>staidx0.mul</StaIdx>
+    <Statics>statics0.mul</Statics>
     <Width>896</Width>
     <Height>512</Height>
   </Map>
-  <Tiledata>D:/Nel/Centred/files_new/tiledata.mul</Tiledata>
-  <Radarcol>D:/Nel/Centred/files_new/radarcol.mul</Radarcol>
+  <Tiledata>tiledata.mul</Tiledata>
+  <Radarcol>radarcol.mul</Radarcol>
   <Accounts>
     <Account>
       <Name>admin</Name>
