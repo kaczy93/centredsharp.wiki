@@ -78,7 +78,7 @@ To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in confi
 * CEDConfig
     * CentrEdPlus - [boolean] Indicator if server should handle CentrED 0.6.3 or CentrED+ 0.7.9 client
     * Map 
-        * Map - [string] path to mapX file
+        * Map - [string] path to mapX file, can be both MUL and UOP
         * StaIdx - [string] path to staidxX file
         * Statics - [string] path to staticsX file
         * Width - [int] width of map in blocks
