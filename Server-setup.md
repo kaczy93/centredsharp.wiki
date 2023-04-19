@@ -72,6 +72,12 @@ To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in confi
       </Area>
     </Region>
   </Regions>
+  <AutoBackup>
+    <Enabled>false</Enabled>
+    <Directory>backups</Directory>
+    <MaxBackups>7</MaxBackups>
+    <Interval>PT12H</Interval>
+  </AutoBackup>
 </CEDConfig>
 ```
 ## Config entries
@@ -104,6 +110,11 @@ To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in confi
             * Name - [string] region name
             * Area - [array] region area list
                 * Rect - (x1,x2,y1,y2) rectangular area of region
+    * Autobackup - automatic map backup configuration
+        * Enabled - is automatic backup enabled
+        * Directory - directory where automatic backups will be stored
+        * MaxBackups - Maximum number of backups to store, if exceeded, oldest one will be deleted
+        * Interval - Interval between backups in [xsduration format](https://www.ibm.com/docs/en/i/7.1?topic=types-xsduration)
 
 ## Standard Map Sizes:
 | # | Facet           | Size(tiles) | Size(blocks) | Files                                   |
