@@ -1,7 +1,7 @@
 
 # Table of contents
 1. [Server Setup](#server-setup)
-    1. [Building](#building)
+    1. [Download](#download)
     2. [Running](#running)
     3. [Example config](#example-config)
 2. [Config entries](#config-entries)
@@ -9,21 +9,22 @@
 4. [CentrED/CentrED+ Migration](#migration)
     1. [CentrED](#centred)
     2. [CentrED+](#centred+)
+5. [Building](#building)
 
 ## Server Setup
-### Building
-Simply run in terminal:
-
-`dotnet build`
-
-To build a release
-
-`dotnet build -c release`
+### Download
+Download package for your operating system from [github releases](https://github.com/kaczy93/centredsharp/releases).\
+Keep in mind, that release tagged as _**dev**_ may be unstable.\
+Once downloaded, extract the package with suitable tool (WinRar, 7-zip on windows, unzip for *nix)
 
 ### Running
-Just run the application.\
-It will look for xml config file with the same name as executable (eg. **cedserver.exe** and **cedserver.xml**)\
-If config file is absent, it will guide you through basic configuration
+To run the Server, you need [.NET 7 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)\
+Just run the **Cedserver** executable\
+It will look for xml config file with the same name as executable (eg. **Cedserver.exe** and **Cedserver.xml**)\
+If config file is absent, it will guide you through basic configuration.\
+If you want to run with different configuration file:
+* (Graphical) Drag-drop desired config file onto executable
+* (Command Line) Pass path to config file to executable e.g. `./Cedserver some_config.xml`
 
 ### CentrED+ mode
 To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in configuration file
@@ -138,3 +139,10 @@ Simply replace cedserver.exe and you're ready to go
 Users of CentrED+ have to adapt their config in a predfined way:
 * Remove Language, Map.Prefix and Map.Format
 * Add CentrEdPlus flag
+
+## Building
+To build you need a [.NET 7 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)\
+If you want to build the project yourself, clone the repository and in root of the cloned directory execute\
+`dotnet build`\
+If you want to build without debug information\
+`dotnet build -c Release`
