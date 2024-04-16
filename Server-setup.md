@@ -122,13 +122,13 @@ To enable compatibility with CentrED+ client, change flag `CentrEdPlus` in confi
 |---|-----------------|-------------|--------------|-----------------------------------------|
 | 0 | Pre-Alpha       | 1024x1024   | 128x128      | map0.mul<br>staidx0.mul<br>statics0.mul |
 | 0 | Felucca(Pre-ML) | 6144x4096   | 768x512      | map0.mul<br>staidx0.mul<br>statics0.mul |
-| 0 | Felucca         | 7168x4096   | 896x512      | map0.mul/map0LegacyMUL.uop<br>staidx0.mul<br>statics0.mul |
+| 0 | Felucca         | 7168x4096   | 896x512      | map0.mul<br>map0LegacyMUL.uop<br>staidx0.mul<br>statics0.mul |
 | 1 | Trammel(Pre-ML) | 6144x4096   | 768x512      | map1.mul<br>staidx1.mul<br>statics1.mul |
-| 1 | Trammel         | 7168x4096   | 896x512      | map1.mul/map1LegacyMUL.uop<br>staidx1.mul<br>statics1.mul |
-| 2 | Ilshenar        | 2304x1600   | 288x200      | map2.mul/map2LegacyMUL.uop<br>staidx2.mul<br>statics2.mul |
-| 3 | Malas           | 2560x2048   | 320x256      | map3.mul/map3LegacyMUL.uop<br>staidx3.mul<br>statics3.mul |
-| 4 | Tokuno          | 1448x1448   | 181x181      | map4.mul/map4LegacyMUL.uop<br>staidx4.mul<br>statics4.mul |
-| 5 | TerMur          | 1280x4096   | 160x512      | map5.mul/map5LegacyMUL.uop<br>staidx5.mul<br>statics5.mul |
+| 1 | Trammel         | 7168x4096   | 896x512      | map1.mul<br>map1LegacyMUL.uop<br>staidx1.mul<br>statics1.mul |
+| 2 | Ilshenar        | 2304x1600   | 288x200      | map2.mul<br>map2LegacyMUL.uop<br>staidx2.mul<br>statics2.mul |
+| 3 | Malas           | 2560x2048   | 320x256      | map3.mul<br>map3LegacyMUL.uop<br>staidx3.mul<br>statics3.mul |
+| 4 | Tokuno          | 1448x1448   | 181x181      | map4.mul<br>map4LegacyMUL.uop<br>staidx4.mul<br>statics4.mul |
+| 5 | TerMur          | 1280x4096   | 160x512      | map5.mul<br>map5LegacyMUL.uop<br>staidx5.mul<br>statics5.mul |
 
 ## Migration
 CentrED# server config is based on original CentrED config.
