@@ -18,7 +18,7 @@ Keep in mind, that release tagged as _**dev**_ may be unstable.\
 Once downloaded, extract the package with suitable tool (WinRar, 7-zip on windows, unzip for *nix)
 
 ### Running
-To run the Server, you need [.NET 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)\
+To run the Server, you need [.NET 9 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)\
 Just run the **Cedserver** executable\
 It will look for xml config file with the same name as executable (eg. **Cedserver.exe** and **Cedserver.xml**)\
 If config file is absent, it will guide you through basic configuration.\
@@ -141,7 +141,7 @@ Users of CentrED+ have to adapt their config in a predfined way:
 * Add CentrEdPlus flag
 
 ## Building
-To build you need a [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)\
+To build you need a [.NET 9 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)\
 If you want to build the project yourself, clone the repository and in root of the cloned directory execute\
 `dotnet build`\
 If you want to build without debug information\
