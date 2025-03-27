@@ -18,7 +18,7 @@ Keep in mind, that release tagged as _**dev**_ may be unstable.\
 Once downloaded, extract the package with suitable tool (WinRar, 7-zip on windows, unzip for *nix)
 
 ### Running
-To run the Server, you need [.NET 9 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)\
+To run the Server, you need [.NET 9 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/9.0)\
 Just run the **Cedserver** executable\
 It will look for xml config file with the same name as executable (eg. **Cedserver.exe** and **Cedserver.xml**)\
 If config file is absent, it will guide you through basic configuration.\
